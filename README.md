@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://3dawn.xyz/logo-mark.png" alt="3Dawn" width="80" />
+  <img src="docs/logo.png" alt="3Dawn" width="120" />
   <h1>3Dawn Contracts</h1>
   <p><strong>ERC-721 smart contracts for the 3Dawn AI 3D asset marketplace on Robinhood Chain</strong></p>
 
